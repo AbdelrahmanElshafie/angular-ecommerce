@@ -1,0 +1,91 @@
+<div class="w-full">
+  <label
+    *ngIf="label"
+    [for]="id"
+    class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1"
+  >
+    {{ label }}
+    <span *ngIf="required" class="text-red-500 ml-1" aria-label="required">*</span>
+  </label>
+
+  <div class="relative">
+    <button
+      type="button"
+      [id]="id"
+      [disabled]="disabled"
+      [class]="selectClasses"
+      [attr.aria-expanded]="isOpen"
+      [attr.aria-haspopup]="true"
+      [attr.aria-invalid]="!!error"
+      [attr.aria-describedby]="error ? id + '-error' : helperText ? id + '-helper' : null"
+      (click)="toggleDropdown()"
+      (keydown)="onKeyDown($event)"
+    >
+      <span [class.text-gray-500]="!selectedOption">{{ displayValue }}</span>
+      <svg
+        class="h-4 w-4 text-gray-400 transition-transform"
+        [class.rotate-180]="isOpen"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 20 20"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+          clip-rule="evenodd"
+        />
+      </svg>
+    </button>
+
+    <!-- Dropdown -->
+    <div
+      *ngIf="isOpen"
+      class="absolute z-50 mt-1 w-full rounded-md border border-gray-300 bg-white shadow-lg dark:border-gray-700 dark:bg-gray-950"
+      role="listbox"
+    >
+      <ul class="max-h-60 overflow-auto py-1">
+        <li
+          *ngFor="let option of options"
+          [class]="getOptionClasses(option)"
+          [attr.aria-selected]="option.value === value"
+          [attr.aria-disabled]="option.disabled"
+          (click)="selectOption(option)"
+        >
+          {{ option.label }}
+          <svg
+            *ngIf="option.value === value"
+            class="h-4 w-4 text-blue-600 dark:text-blue-400"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+              clip-rule="evenodd"
+            />
+          </svg>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p
+    *ngIf="error"
+    [id]="id + '-error'"
+    class="mt-1 text-sm text-red-600 dark:text-red-400"
+    role="alert"
+  >
+    {{ error }}
+  </p>
+
+  <p
+    *ngIf="helperText && !error"
+    [id]="id + '-helper'"
+    class="mt-1 text-sm text-gray-500 dark:text-gray-400"
+  >
+    {{ helperText }}
+  </p>
+</div>

@@ -1,0 +1,321 @@
+[
+  {
+    "id": "vendor-1",
+    "handle": "techzone",
+    "name": {
+      "en": "TechZone",
+      "ar": "تك زون"
+    },
+    "description": {
+      "en": "Your trusted source for cutting-edge technology and electronics. We offer the latest gadgets, computers, and accessories with exceptional customer service.",
+      "ar": "مصدرك الموثوق للتكنولوجيا والإلكترونيات المتطورة. نحن نقدم أحدث الأدوات والحواسيب والملحقات مع خدمة عملاء استثنائية."
+    },
+    "logo": {
+      "id": "logo-vendor-1",
+      "url": "/assets/images/vendors/techzone-logo.png",
+      "alt": "TechZone Logo"
+    },
+    "banner": {
+      "id": "banner-vendor-1",
+      "url": "/assets/images/vendors/techzone-banner.jpg",
+      "alt": "TechZone Banner"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 1250
+    },
+    "location": {
+      "city": {
+        "en": "Dubai",
+        "ar": "دبي"
+      },
+      "country": {
+        "en": "UAE",
+        "ar": "الإمارات"
+      }
+    },
+    "badges": [
+      {
+        "id": "badge-1",
+        "type": "top_seller",
+        "label": {
+          "en": "Top Seller",
+          "ar": "أفضل بائع"
+        }
+      },
+      {
+        "id": "badge-2",
+        "type": "fast_shipping",
+        "label": {
+          "en": "Fast Shipping",
+          "ar": "شحن سريع"
+        }
+      }
+    ],
+    "policies": {
+      "returnPolicy": {
+        "en": "30-day return policy for all products. Items must be in original condition.",
+        "ar": "سياسة الإرجاع لمدة 30 يومًا لجميع المنتجات. يجب أن تكون العناصر في حالتها الأصلية."
+      },
+      "shippingPolicy": {
+        "en": "Free shipping on orders over $100. Express delivery available.",
+        "ar": "شحن مجاني للطلبات التي تزيد عن 100 دولار. التوصيل السريع متاح."
+      }
+    },
+    "contactInfo": {
+      "email": "support@techzone.com",
+      "phone": "+971-4-123-4567",
+      "website": "https://techzone.com"
+    },
+    "stats": {
+      "totalProducts": 145,
+      "responseTime": "within 2 hours",
+      "joinedDate": "2020-03-15T00:00:00.000Z"
+    },
+    "dates": {
+      "createdAt": "2020-03-15T10:30:00.000Z",
+      "updatedAt": "2025-10-10T14:20:00.000Z"
+    }
+  },
+  {
+    "id": "vendor-2",
+    "handle": "fashion-hub",
+    "name": {
+      "en": "Fashion Hub",
+      "ar": "محور الموضة"
+    },
+    "description": {
+      "en": "Curated fashion for the modern wardrobe. Discover unique pieces from emerging designers and established brands.",
+      "ar": "أزياء منسقة لخزانة الملابس العصرية. اكتشف قطعًا فريدة من المصممين الناشئين والعلامات التجارية الراسخة."
+    },
+    "logo": {
+      "id": "logo-vendor-2",
+      "url": "/assets/images/vendors/fashionhub-logo.png",
+      "alt": "Fashion Hub Logo"
+    },
+    "banner": {
+      "id": "banner-vendor-2",
+      "url": "/assets/images/vendors/fashionhub-banner.jpg",
+      "alt": "Fashion Hub Banner"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 892
+    },
+    "location": {
+      "city": {
+        "en": "London",
+        "ar": "لندن"
+      },
+      "country": {
+        "en": "UK",
+        "ar": "المملكة المتحدة"
+      }
+    },
+    "badges": [
+      {
+        "id": "badge-3",
+        "type": "verified",
+        "label": {
+          "en": "Verified",
+          "ar": "موثق"
+        }
+      },
+      {
+        "id": "badge-4",
+        "type": "eco_friendly",
+        "label": {
+          "en": "Eco-Friendly",
+          "ar": "صديق للبيئة"
+        }
+      }
+    ],
+    "policies": {
+      "returnPolicy": {
+        "en": "14-day return for unworn items with tags attached.",
+        "ar": "إرجاع لمدة 14 يومًا للعناصر غير المستخدمة مع وجود العلامات."
+      }
+    },
+    "contactInfo": {
+      "email": "hello@fashionhub.co.uk",
+      "phone": "+44-20-7946-0958"
+    },
+    "stats": {
+      "totalProducts": 320,
+      "responseTime": "within 24 hours",
+      "joinedDate": "2019-06-20T00:00:00.000Z"
+    },
+    "dates": {
+      "createdAt": "2019-06-20T09:00:00.000Z",
+      "updatedAt": "2025-10-11T11:45:00.000Z"
+    }
+  },
+  {
+    "id": "vendor-3",
+    "handle": "home-essentials",
+    "name": {
+      "en": "Home Essentials",
+      "ar": "أساسيات المنزل"
+    },
+    "description": {
+      "en": "Transform your living space with our carefully selected home decor and furniture. Quality meets affordability.",
+      "ar": "حول مساحة معيشتك مع ديكور منزلي وأثاث مختار بعناية. الجودة تلتقي بالقدرة على تحمل التكاليف."
+    },
+    "logo": {
+      "id": "logo-vendor-3",
+      "url": "/assets/images/vendors/homeessentials-logo.png",
+      "alt": "Home Essentials Logo"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 634
+    },
+    "location": {
+      "city": {
+        "en": "New York",
+        "ar": "نيويورك"
+      },
+      "country": {
+        "en": "USA",
+        "ar": "الولايات المتحدة"
+      }
+    },
+    "badges": [
+      {
+        "id": "badge-5",
+        "type": "fast_shipping",
+        "label": {
+          "en": "Fast Shipping",
+          "ar": "شحن سريع"
+        }
+      }
+    ],
+    "contactInfo": {
+      "email": "care@homeessentials.com"
+    },
+    "stats": {
+      "totalProducts": 189,
+      "responseTime": "within 12 hours",
+      "joinedDate": "2021-01-10T00:00:00.000Z"
+    },
+    "dates": {
+      "createdAt": "2021-01-10T08:15:00.000Z",
+      "updatedAt": "2025-10-09T16:30:00.000Z"
+    }
+  },
+  {
+    "id": "vendor-4",
+    "handle": "beauty-bliss",
+    "name": {
+      "en": "Beauty Bliss",
+      "ar": "نعيم الجمال"
+    },
+    "description": {
+      "en": "Premium skincare and beauty products sourced from around the world. Cruelty-free and results-driven.",
+      "ar": "منتجات العناية بالبشرة والجمال الممتازة من جميع أنحاء العالم. خالية من القسوة وموجهة نحو النتائج."
+    },
+    "logo": {
+      "id": "logo-vendor-4",
+      "url": "/assets/images/vendors/beautybliss-logo.png",
+      "alt": "Beauty Bliss Logo"
+    },
+    "rating": {
+      "average": 4.9,
+      "count": 1580
+    },
+    "location": {
+      "city": {
+        "en": "Paris",
+        "ar": "باريس"
+      },
+      "country": {
+        "en": "France",
+        "ar": "فرنسا"
+      }
+    },
+    "badges": [
+      {
+        "id": "badge-6",
+        "type": "top_seller",
+        "label": {
+          "en": "Top Seller",
+          "ar": "أفضل بائع"
+        }
+      },
+      {
+        "id": "badge-7",
+        "type": "verified",
+        "label": {
+          "en": "Verified",
+          "ar": "موثق"
+        }
+      }
+    ],
+    "contactInfo": {
+      "email": "contact@beautybliss.fr",
+      "phone": "+33-1-42-86-82-00"
+    },
+    "stats": {
+      "totalProducts": 267,
+      "responseTime": "within 4 hours",
+      "joinedDate": "2018-09-05T00:00:00.000Z"
+    },
+    "dates": {
+      "createdAt": "2018-09-05T12:00:00.000Z",
+      "updatedAt": "2025-10-12T09:15:00.000Z"
+    }
+  },
+  {
+    "id": "vendor-5",
+    "handle": "sports-pro",
+    "name": {
+      "en": "Sports Pro",
+      "ar": "سبورتس برو"
+    },
+    "description": {
+      "en": "Professional-grade sports equipment and activewear for athletes of all levels.",
+      "ar": "معدات رياضية وملابس رياضية احترافية للرياضيين من جميع المستويات."
+    },
+    "logo": {
+      "id": "logo-vendor-5",
+      "url": "/assets/images/vendors/sportspro-logo.png",
+      "alt": "Sports Pro Logo"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 743
+    },
+    "location": {
+      "city": {
+        "en": "Sydney",
+        "ar": "سيدني"
+      },
+      "country": {
+        "en": "Australia",
+        "ar": "أستراليا"
+      }
+    },
+    "badges": [
+      {
+        "id": "badge-8",
+        "type": "new",
+        "label": {
+          "en": "New Vendor",
+          "ar": "بائع جديد"
+        }
+      }
+    ],
+    "contactInfo": {
+      "email": "info@sportspro.com.au"
+    },
+    "stats": {
+      "totalProducts": 156,
+      "responseTime": "within 6 hours",
+      "joinedDate": "2024-03-01T00:00:00.000Z"
+    },
+    "dates": {
+      "createdAt": "2024-03-01T10:00:00.000Z",
+      "updatedAt": "2025-10-11T13:20:00.000Z"
+    }
+  }
+]

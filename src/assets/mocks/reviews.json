@@ -1,0 +1,335 @@
+[
+  {
+    "id": "rev-1",
+    "productId": "prod-1",
+    "userId": "user-1",
+    "userName": "Sarah Johnson",
+    "userAvatar": "/assets/images/avatars/user-1.jpg",
+    "rating": 5,
+    "title": "Best headphones I've ever owned!",
+    "comment": "The noise cancellation is incredible. I use these daily for work calls and music. Battery life is exactly as advertised - I charge them once a week. Comfort is outstanding even after hours of use.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 45,
+    "dates": {
+      "createdAt": "2025-09-15T14:30:00.000Z",
+      "updatedAt": "2025-09-15T14:30:00.000Z"
+    }
+  },
+  {
+    "id": "rev-2",
+    "productId": "prod-1",
+    "userId": "user-2",
+    "userName": "Michael Chen",
+    "rating": 4,
+    "title": "Great sound, minor comfort issue",
+    "comment": "Sound quality is excellent and ANC works well. Only downside is they get a bit warm after extended use. Otherwise highly recommend.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 12,
+    "dates": {
+      "createdAt": "2025-10-01T10:15:00.000Z",
+      "updatedAt": "2025-10-01T10:15:00.000Z"
+    }
+  },
+  {
+    "id": "rev-3",
+    "productId": "prod-2",
+    "userId": "user-3",
+    "userName": "Emma Rodriguez",
+    "userAvatar": "/assets/images/avatars/user-3.jpg",
+    "rating": 5,
+    "title": "Perfect fitness companion",
+    "comment": "Tracks everything I need - steps, heart rate, sleep. GPS is accurate for runs. Battery lasts about 5 days with regular use. Love the design too!",
+    "images": [
+      {
+        "id": "rev-img-1",
+        "url": "/assets/images/reviews/smartwatch-wrist.jpg",
+        "alt": "Smart watch on wrist"
+      }
+    ],
+    "isVerifiedPurchase": true,
+    "helpfulCount": 28,
+    "dates": {
+      "createdAt": "2025-09-20T16:45:00.000Z",
+      "updatedAt": "2025-09-20T16:45:00.000Z"
+    }
+  },
+  {
+    "id": "rev-4",
+    "productId": "prod-2",
+    "userId": "user-4",
+    "userName": "James Wilson",
+    "rating": 4,
+    "title": "Good value for money",
+    "comment": "Does everything it promises. Setup was easy. Only wish the screen was slightly bigger, but that's a minor complaint.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 8,
+    "dates": {
+      "createdAt": "2025-10-05T09:20:00.000Z",
+      "updatedAt": "2025-10-05T09:20:00.000Z"
+    }
+  },
+  {
+    "id": "rev-5",
+    "productId": "prod-3",
+    "userId": "user-5",
+    "userName": "Lisa Anderson",
+    "rating": 5,
+    "title": "Softest t-shirt ever!",
+    "comment": "The quality is amazing. Washed it multiple times and it still looks brand new. True to size. Will definitely buy more colors.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 67,
+    "dates": {
+      "createdAt": "2025-08-10T11:00:00.000Z",
+      "updatedAt": "2025-08-10T11:00:00.000Z"
+    }
+  },
+  {
+    "id": "rev-6",
+    "productId": "prod-3",
+    "userId": "user-6",
+    "userName": "David Kim",
+    "rating": 5,
+    "title": "Worth every penny",
+    "comment": "Eco-friendly and comfortable. The fit is perfect and the fabric quality is exceptional.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 34,
+    "dates": {
+      "createdAt": "2025-09-02T13:30:00.000Z",
+      "updatedAt": "2025-09-02T13:30:00.000Z"
+    }
+  },
+  {
+    "id": "rev-7",
+    "productId": "prod-4",
+    "userId": "user-7",
+    "userName": "Sophie Martin",
+    "userAvatar": "/assets/images/avatars/user-7.jpg",
+    "rating": 5,
+    "title": "Beautiful addition to my bedroom",
+    "comment": "The craftsmanship is excellent. Gives off warm, ambient light. Looks much more expensive than it is!",
+    "images": [
+      {
+        "id": "rev-img-2",
+        "url": "/assets/images/reviews/lamp-bedroom.jpg",
+        "alt": "Lamp in bedroom setting"
+      }
+    ],
+    "isVerifiedPurchase": true,
+    "helpfulCount": 21,
+    "dates": {
+      "createdAt": "2025-09-28T15:10:00.000Z",
+      "updatedAt": "2025-09-28T15:10:00.000Z"
+    }
+  },
+  {
+    "id": "rev-8",
+    "productId": "prod-4",
+    "userId": "user-8",
+    "userName": "Robert Taylor",
+    "rating": 4,
+    "title": "Nice lamp, cord could be longer",
+    "comment": "Quality is great, design is minimalist and modern. Only issue is the cord length - had to use an extension cord.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 9,
+    "dates": {
+      "createdAt": "2025-10-03T08:45:00.000Z",
+      "updatedAt": "2025-10-03T08:45:00.000Z"
+    }
+  },
+  {
+    "id": "rev-9",
+    "productId": "prod-5",
+    "userId": "user-9",
+    "userName": "Amanda Lee",
+    "rating": 5,
+    "title": "Visible results in 2 weeks!",
+    "comment": "My skin looks brighter and more even. Dark spots are fading. No irritation even though I have sensitive skin. This is my holy grail serum now!",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 156,
+    "dates": {
+      "createdAt": "2025-09-05T12:20:00.000Z",
+      "updatedAt": "2025-09-05T12:20:00.000Z"
+    }
+  },
+  {
+    "id": "rev-10",
+    "productId": "prod-5",
+    "userId": "user-10",
+    "userName": "Jessica Brown",
+    "userAvatar": "/assets/images/avatars/user-10.jpg",
+    "rating": 5,
+    "title": "Game changer for my skincare routine",
+    "comment": "Absorbs quickly, no sticky residue. I've noticed a significant improvement in my skin texture and brightness. Worth every cent!",
+    "images": [
+      {
+        "id": "rev-img-3",
+        "url": "/assets/images/reviews/serum-results.jpg",
+        "alt": "Before and after results"
+      }
+    ],
+    "isVerifiedPurchase": true,
+    "helpfulCount": 89,
+    "dates": {
+      "createdAt": "2025-09-18T14:55:00.000Z",
+      "updatedAt": "2025-09-18T14:55:00.000Z"
+    }
+  },
+  {
+    "id": "rev-11",
+    "productId": "prod-5",
+    "userId": "user-11",
+    "userName": "Olivia Garcia",
+    "rating": 4,
+    "title": "Good serum, slight tingle",
+    "comment": "Works well but causes a slight tingling sensation when first applied. Goes away quickly though. Results are good!",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 23,
+    "dates": {
+      "createdAt": "2025-10-08T10:30:00.000Z",
+      "updatedAt": "2025-10-08T10:30:00.000Z"
+    }
+  },
+  {
+    "id": "rev-12",
+    "productId": "prod-6",
+    "userId": "user-12",
+    "userName": "Rachel Green",
+    "rating": 5,
+    "title": "Perfect for my yoga practice",
+    "comment": "Excellent grip, even when sweaty. Thickness provides great cushioning for my joints. Easy to clean and the carrying strap is very convenient.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 42,
+    "dates": {
+      "createdAt": "2025-09-12T09:15:00.000Z",
+      "updatedAt": "2025-09-12T09:15:00.000Z"
+    }
+  },
+  {
+    "id": "rev-13",
+    "productId": "prod-6",
+    "userId": "user-13",
+    "userName": "Daniel White",
+    "rating": 5,
+    "title": "High quality mat",
+    "comment": "Much better than my previous mat. No slipping whatsoever and very durable. Highly recommend for anyone serious about yoga.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 18,
+    "dates": {
+      "createdAt": "2025-10-02T16:00:00.000Z",
+      "updatedAt": "2025-10-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "rev-14",
+    "productId": "prod-7",
+    "userId": "user-14",
+    "userName": "Emily Davis",
+    "userAvatar": "/assets/images/avatars/user-14.jpg",
+    "rating": 5,
+    "title": "Wonderful book selection",
+    "comment": "All five books are excellent. Great variety and perfect for our book club. Packaging was careful and books arrived in perfect condition.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 31,
+    "dates": {
+      "createdAt": "2025-09-25T13:40:00.000Z",
+      "updatedAt": "2025-09-25T13:40:00.000Z"
+    }
+  },
+  {
+    "id": "rev-15",
+    "productId": "prod-7",
+    "userId": "user-15",
+    "userName": "Christopher Miller",
+    "rating": 4,
+    "title": "Great value collection",
+    "comment": "Four out of five books were amazing. The fifth wasn't quite my taste but overall a great deal for the price.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 14,
+    "dates": {
+      "createdAt": "2025-10-06T11:25:00.000Z",
+      "updatedAt": "2025-10-06T11:25:00.000Z"
+    }
+  },
+  {
+    "id": "rev-16",
+    "productId": "prod-8",
+    "userId": "user-16",
+    "userName": "Victoria Thomas",
+    "rating": 5,
+    "title": "Perfect everyday bag",
+    "comment": "The leather quality is outstanding. Multiple compartments keep me organized. Gets compliments everywhere I go!",
+    "images": [
+      {
+        "id": "rev-img-4",
+        "url": "/assets/images/reviews/bag-worn.jpg",
+        "alt": "Bag being worn"
+      }
+    ],
+    "isVerifiedPurchase": true,
+    "helpfulCount": 38,
+    "dates": {
+      "createdAt": "2025-09-08T14:20:00.000Z",
+      "updatedAt": "2025-09-08T14:20:00.000Z"
+    }
+  },
+  {
+    "id": "rev-17",
+    "productId": "prod-8",
+    "userId": "user-17",
+    "userName": "Matthew Jackson",
+    "rating": 4,
+    "title": "Quality leather bag",
+    "comment": "Bought this as a gift for my wife and she loves it. Leather smells great and hardware feels solid.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 11,
+    "dates": {
+      "createdAt": "2025-10-10T09:50:00.000Z",
+      "updatedAt": "2025-10-10T09:50:00.000Z"
+    }
+  },
+  {
+    "id": "rev-18",
+    "productId": "prod-1",
+    "userId": "user-18",
+    "userName": "Jennifer Moore",
+    "rating": 5,
+    "title": "Amazing for flights!",
+    "comment": "Used these on a 12-hour flight and they were perfect. Blocked out all the noise and stayed comfortable the entire time.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 27,
+    "dates": {
+      "createdAt": "2025-10-09T15:35:00.000Z",
+      "updatedAt": "2025-10-09T15:35:00.000Z"
+    }
+  },
+  {
+    "id": "rev-19",
+    "productId": "prod-3",
+    "userId": "user-19",
+    "userName": "Kevin Martinez",
+    "rating": 4,
+    "title": "Great basic tee",
+    "comment": "Soft and comfortable. Fits well. Only complaint is it wrinkles easily but that's expected with 100% cotton.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 19,
+    "dates": {
+      "createdAt": "2025-09-30T10:10:00.000Z",
+      "updatedAt": "2025-09-30T10:10:00.000Z"
+    }
+  },
+  {
+    "id": "rev-20",
+    "productId": "prod-5",
+    "userId": "user-20",
+    "userName": "Nicole Harris",
+    "rating": 5,
+    "title": "Third bottle already!",
+    "comment": "This is my third bottle. It's that good. My skin has never looked better and I always get asked what I use.",
+    "isVerifiedPurchase": true,
+    "helpfulCount": 94,
+    "dates": {
+      "createdAt": "2025-10-11T12:45:00.000Z",
+      "updatedAt": "2025-10-11T12:45:00.000Z"
+    }
+  }
+]

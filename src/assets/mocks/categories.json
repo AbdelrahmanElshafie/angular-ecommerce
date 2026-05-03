@@ -1,0 +1,116 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "electronics",
+    "name": {
+      "en": "Electronics",
+      "ar": "الإلكترونيات"
+    },
+    "description": {
+      "en": "Latest gadgets and electronic devices",
+      "ar": "أحدث الأجهزة والأجهزة الإلكترونية"
+    },
+    "image": {
+      "id": "img-cat-1",
+      "url": "/assets/images/categories/electronics.jpg",
+      "alt": "Electronics Category"
+    },
+    "productCount": 45,
+    "order": 1
+  },
+  {
+    "id": "cat-2",
+    "slug": "fashion",
+    "name": {
+      "en": "Fashion",
+      "ar": "الموضة"
+    },
+    "description": {
+      "en": "Trendy clothing and accessories",
+      "ar": "ملابس وإكسسوارات عصرية"
+    },
+    "image": {
+      "id": "img-cat-2",
+      "url": "/assets/images/categories/fashion.jpg",
+      "alt": "Fashion Category"
+    },
+    "productCount": 120,
+    "order": 2
+  },
+  {
+    "id": "cat-3",
+    "slug": "home-garden",
+    "name": {
+      "en": "Home & Garden",
+      "ar": "المنزل والحديقة"
+    },
+    "description": {
+      "en": "Everything for your home and garden",
+      "ar": "كل شيء لمنزلك وحديقتك"
+    },
+    "image": {
+      "id": "img-cat-3",
+      "url": "/assets/images/categories/home-garden.jpg",
+      "alt": "Home & Garden Category"
+    },
+    "productCount": 78,
+    "order": 3
+  },
+  {
+    "id": "cat-4",
+    "slug": "beauty-health",
+    "name": {
+      "en": "Beauty & Health",
+      "ar": "الجمال والصحة"
+    },
+    "description": {
+      "en": "Premium beauty and wellness products",
+      "ar": "منتجات الجمال والعافية الفاخرة"
+    },
+    "image": {
+      "id": "img-cat-4",
+      "url": "/assets/images/categories/beauty-health.jpg",
+      "alt": "Beauty & Health Category"
+    },
+    "productCount": 92,
+    "order": 4
+  },
+  {
+    "id": "cat-5",
+    "slug": "sports-outdoors",
+    "name": {
+      "en": "Sports & Outdoors",
+      "ar": "الرياضة والهواء الطلق"
+    },
+    "description": {
+      "en": "Gear for active lifestyles",
+      "ar": "معدات لأسلوب حياة نشط"
+    },
+    "image": {
+      "id": "img-cat-5",
+      "url": "/assets/images/categories/sports-outdoors.jpg",
+      "alt": "Sports & Outdoors Category"
+    },
+    "productCount": 63,
+    "order": 5
+  },
+  {
+    "id": "cat-6",
+    "slug": "books-media",
+    "name": {
+      "en": "Books & Media",
+      "ar": "الكتب والإعلام"
+    },
+    "description": {
+      "en": "Books, music, and entertainment",
+      "ar": "الكتب والموسيقى والترفيه"
+    },
+    "image": {
+      "id": "img-cat-6",
+      "url": "/assets/images/categories/books-media.jpg",
+      "alt": "Books & Media Category"
+    },
+    "productCount": 210,
+    "order": 6
+  }
+]

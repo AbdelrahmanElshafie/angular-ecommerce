@@ -1,0 +1,543 @@
+[
+  {
+    "id": "prod-1",
+    "slug": "wireless-noise-cancelling-headphones",
+    "name": {
+      "en": "Premium Wireless Noise-Cancelling Headphones",
+      "ar": "سماعات رأس لاسلكية ممتازة بخاصية إلغاء الضوضاء"
+    },
+    "description": {
+      "en": "Experience superior sound quality with our flagship wireless headphones featuring active noise cancellation, 30-hour battery life, and premium comfort padding. Perfect for travel, work, or leisure.",
+      "ar": "استمتع بجودة صوت فائقة مع سماعات الرأس اللاسلكية الرائدة لدينا والتي تتميز بإلغاء الضوضاء النشط وعمر بطارية يصل إلى 30 ساعة ووسادة راحة فاخرة. مثالية للسفر أو العمل أو الترفيه."
+    },
+    "shortDescription": {
+      "en": "Premium wireless headphones with 30hr battery and active noise cancellation",
+      "ar": "سماعات رأس لاسلكية فاخرة مع بطارية 30 ساعة وإلغاء ضوضاء نشط"
+    },
+    "images": [
+      {
+        "id": "img-prod-1-1",
+        "url": "/assets/images/products/electronics/headphones-main.jpg",
+        "alt": "Wireless Headphones Front View",
+        "priority": true
+      },
+      {
+        "id": "img-prod-1-2",
+        "url": "/assets/images/products/electronics/headphones-side.jpg",
+        "alt": "Wireless Headphones Side View"
+      },
+      {
+        "id": "img-prod-1-3",
+        "url": "/assets/images/products/electronics/headphones-case.jpg",
+        "alt": "Wireless Headphones with Case"
+      }
+    ],
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "compareAtAmount": 399.99
+    },
+    "categoryId": "cat-1",
+    "vendorId": "vendor-1",
+    "inventory": {
+      "quantity": 45,
+      "isInStock": true,
+      "lowStockThreshold": 10
+    },
+    "specifications": [
+      {
+        "name": {"en": "Battery Life", "ar": "عمر البطارية"},
+        "value": {"en": "30 hours", "ar": "30 ساعة"}
+      },
+      {
+        "name": {"en": "Bluetooth Version", "ar": "إصدار البلوتوث"},
+        "value": {"en": "5.2", "ar": "5.2"}
+      },
+      {
+        "name": {"en": "Weight", "ar": "الوزن"},
+        "value": {"en": "250g", "ar": "250 جرام"}
+      }
+    ],
+    "tags": ["wireless", "audio", "noise-cancelling", "premium"],
+    "isFeatured": true,
+    "isNew": false,
+    "rating": {
+      "average": 4.7,
+      "count": 328,
+      "distribution": {
+        "1": 5,
+        "2": 10,
+        "3": 25,
+        "4": 88,
+        "5": 200
+      }
+    },
+    "seo": {
+      "metaTitle": {
+        "en": "Premium Wireless Noise-Cancelling Headphones | Araak",
+        "ar": "سماعات رأس لاسلكية ممتازة بخاصية إلغاء الضوضاء | عراق"
+      },
+      "metaDescription": {
+        "en": "Shop premium wireless headphones with active noise cancellation and 30-hour battery life.",
+        "ar": "تسوق سماعات رأس لاسلكية فاخرة مع إلغاء ضوضاء نشط وعمر بطارية 30 ساعة."
+      }
+    },
+    "dates": {
+      "createdAt": "2024-08-15T10:00:00.000Z",
+      "updatedAt": "2025-10-10T14:30:00.000Z"
+    }
+  },
+  {
+    "id": "prod-2",
+    "slug": "smart-fitness-watch",
+    "name": {
+      "en": "Smart Fitness Watch Pro",
+      "ar": "ساعة اللياقة الذكية برو"
+    },
+    "description": {
+      "en": "Track your fitness goals with precision. Features heart rate monitoring, GPS tracking, sleep analysis, and 50+ sport modes. Water-resistant up to 50m.",
+      "ar": "تتبع أهداف اللياقة البدنية الخاصة بك بدقة. يتميز بمراقبة معدل ضربات القلب وتتبع GPS وتحليل النوم و50+ وضع رياضي. مقاوم للماء حتى 50 متر."
+    },
+    "shortDescription": {
+      "en": "Advanced fitness tracking with GPS and heart rate monitor",
+      "ar": "تتبع لياقة متقدم مع GPS ومراقب معدل ضربات القلب"
+    },
+    "images": [
+      {
+        "id": "img-prod-2-1",
+        "url": "/assets/images/products/electronics/smartwatch-main.jpg",
+        "alt": "Smart Fitness Watch",
+        "priority": true
+      },
+      {
+        "id": "img-prod-2-2",
+        "url": "/assets/images/products/electronics/smartwatch-side.jpg",
+        "alt": "Smart Watch Side View"
+      }
+    ],
+    "price": {
+      "amount": 249.99,
+      "currency": "USD"
+    },
+    "categoryId": "cat-5",
+    "vendorId": "vendor-1",
+    "variants": [
+      {
+        "id": "var-1",
+        "name": {"en": "Black", "ar": "أسود"},
+        "options": [{"name": "Color", "value": "Black"}],
+        "sku": "SFW-BLK",
+        "inventory": {"quantity": 30, "isInStock": true}
+      },
+      {
+        "id": "var-2",
+        "name": {"en": "Silver", "ar": "فضي"},
+        "options": [{"name": "Color", "value": "Silver"}],
+        "sku": "SFW-SLV",
+        "inventory": {"quantity": 25, "isInStock": true}
+      }
+    ],
+    "inventory": {
+      "quantity": 55,
+      "isInStock": true
+    },
+    "tags": ["fitness", "wearable", "sports", "health"],
+    "isFeatured": true,
+    "isNew": true,
+    "rating": {
+      "average": 4.5,
+      "count": 156,
+      "distribution": {
+        "1": 3,
+        "2": 5,
+        "3": 18,
+        "4": 55,
+        "5": 75
+      }
+    },
+    "dates": {
+      "createdAt": "2025-09-01T08:00:00.000Z",
+      "updatedAt": "2025-10-11T09:15:00.000Z"
+    }
+  },
+  {
+    "id": "prod-3",
+    "slug": "organic-cotton-t-shirt",
+    "name": {
+      "en": "Organic Cotton Essential T-Shirt",
+      "ar": "قميص قطني عضوي أساسي"
+    },
+    "description": {
+      "en": "Soft, breathable, and sustainably made. Our essential t-shirt is crafted from 100% organic cotton with a modern fit that works for any occasion.",
+      "ar": "ناعم وقابل للتنفس ومصنوع بشكل مستدام. قميصنا الأساسي مصنوع من قطن عضوي 100٪ مع قصة عصرية تناسب أي مناسبة."
+    },
+    "shortDescription": {
+      "en": "100% organic cotton, modern fit, eco-friendly",
+      "ar": "100٪ قطن عضوي، قصة عصرية، صديق للبيئة"
+    },
+    "images": [
+      {
+        "id": "img-prod-3-1",
+        "url": "/assets/images/products/fashion/tshirt-white.jpg",
+        "alt": "White Organic Cotton T-Shirt",
+        "priority": true
+      },
+      {
+        "id": "img-prod-3-2",
+        "url": "/assets/images/products/fashion/tshirt-black.jpg",
+        "alt": "Black Organic Cotton T-Shirt"
+      },
+      {
+        "id": "img-prod-3-3",
+        "url": "/assets/images/products/fashion/tshirt-navy.jpg",
+        "alt": "Navy Organic Cotton T-Shirt"
+      }
+    ],
+    "price": {
+      "amount": 35.00,
+      "currency": "USD"
+    },
+    "categoryId": "cat-2",
+    "vendorId": "vendor-2",
+    "variants": [
+      {
+        "id": "var-3",
+        "name": {"en": "Small - White", "ar": "صغير - أبيض"},
+        "options": [{"name": "Size", "value": "S"}, {"name": "Color", "value": "White"}],
+        "sku": "OCT-S-WHT",
+        "inventory": {"quantity": 20, "isInStock": true}
+      },
+      {
+        "id": "var-4",
+        "name": {"en": "Medium - White", "ar": "متوسط - أبيض"},
+        "options": [{"name": "Size", "value": "M"}, {"name": "Color", "value": "White"}],
+        "sku": "OCT-M-WHT",
+        "inventory": {"quantity": 35, "isInStock": true}
+      },
+      {
+        "id": "var-5",
+        "name": {"en": "Large - Black", "ar": "كبير - أسود"},
+        "options": [{"name": "Size", "value": "L"}, {"name": "Color", "value": "Black"}],
+        "sku": "OCT-L-BLK",
+        "inventory": {"quantity": 28, "isInStock": true}
+      }
+    ],
+    "inventory": {
+      "quantity": 150,
+      "isInStock": true
+    },
+    "tags": ["fashion", "sustainable", "basics", "cotton"],
+    "isFeatured": false,
+    "isNew": false,
+    "rating": {
+      "average": 4.8,
+      "count": 492,
+      "distribution": {
+        "1": 2,
+        "2": 8,
+        "3": 15,
+        "4": 97,
+        "5": 370
+      }
+    },
+    "dates": {
+      "createdAt": "2024-05-10T12:00:00.000Z",
+      "updatedAt": "2025-10-09T16:45:00.000Z"
+    }
+  },
+  {
+    "id": "prod-4",
+    "slug": "ceramic-table-lamp",
+    "name": {
+      "en": "Modern Ceramic Table Lamp",
+      "ar": "مصباح طاولة سيراميك حديث"
+    },
+    "description": {
+      "en": "Illuminate your space with style. This handcrafted ceramic lamp features a minimalist design with a textured finish. Includes energy-efficient LED bulb.",
+      "ar": "أضئ مساحتك بأناقة. يتميز هذا المصباح السيراميكي المصنوع يدويًا بتصميم بسيط مع لمسة نهائية محكمة. يتضمن مصباح LED موفر للطاقة."
+    },
+    "shortDescription": {
+      "en": "Handcrafted ceramic lamp with LED bulb included",
+      "ar": "مصباح سيراميكي مصنوع يدويًا مع مصباح LED مضمن"
+    },
+    "images": [
+      {
+        "id": "img-prod-4-1",
+        "url": "/assets/images/products/home/lamp-main.jpg",
+        "alt": "Modern Ceramic Table Lamp",
+        "priority": true
+      },
+      {
+        "id": "img-prod-4-2",
+        "url": "/assets/images/products/home/lamp-detail.jpg",
+        "alt": "Lamp Detail View"
+      }
+    ],
+    "price": {
+      "amount": 89.99,
+      "currency": "USD",
+      "compareAtAmount": 119.99
+    },
+    "categoryId": "cat-3",
+    "vendorId": "vendor-3",
+    "inventory": {
+      "quantity": 12,
+      "isInStock": true,
+      "lowStockThreshold": 5
+    },
+    "tags": ["home-decor", "lighting", "ceramic", "modern"],
+    "isFeatured": true,
+    "isNew": false,
+    "rating": {
+      "average": 4.6,
+      "count": 89,
+      "distribution": {
+        "1": 1,
+        "2": 3,
+        "3": 8,
+        "4": 32,
+        "5": 45
+      }
+    },
+    "dates": {
+      "createdAt": "2024-07-20T14:30:00.000Z",
+      "updatedAt": "2025-10-08T11:20:00.000Z"
+    }
+  },
+  {
+    "id": "prod-5",
+    "slug": "vitamin-c-serum",
+    "name": {
+      "en": "Brightening Vitamin C Serum",
+      "ar": "سيروم فيتامين سي المضيء"
+    },
+    "description": {
+      "en": "Transform your skin with our potent 20% Vitamin C serum. Reduces dark spots, evens skin tone, and boosts radiance. Dermatologist-tested and suitable for all skin types.",
+      "ar": "حول بشرتك مع سيروم فيتامين سي القوي 20٪. يقلل من البقع الداكنة ويوحد لون البشرة ويعزز الإشراق. مختبر من قبل أطباء الجلد ومناسب لجميع أنواع البشرة."
+    },
+    "shortDescription": {
+      "en": "20% Vitamin C formula for brighter, even-toned skin",
+      "ar": "تركيبة فيتامين سي 20٪ لبشرة أكثر إشراقًا وتوحيدًا"
+    },
+    "images": [
+      {
+        "id": "img-prod-5-1",
+        "url": "/assets/images/products/beauty/vitamin-c-serum.jpg",
+        "alt": "Vitamin C Serum Bottle",
+        "priority": true
+      },
+      {
+        "id": "img-prod-5-2",
+        "url": "/assets/images/products/beauty/serum-texture.jpg",
+        "alt": "Serum Texture"
+      }
+    ],
+    "price": {
+      "amount": 45.00,
+      "currency": "USD"
+    },
+    "categoryId": "cat-4",
+    "vendorId": "vendor-4",
+    "inventory": {
+      "quantity": 78,
+      "isInStock": true
+    },
+    "specifications": [
+      {
+        "name": {"en": "Volume", "ar": "الحجم"},
+        "value": {"en": "30ml", "ar": "30 مل"}
+      },
+      {
+        "name": {"en": "Key Ingredient", "ar": "المكون الرئيسي"},
+        "value": {"en": "20% Vitamin C", "ar": "فيتامين سي 20٪"}
+      }
+    ],
+    "tags": ["skincare", "vitamin-c", "serum", "brightening"],
+    "isFeatured": true,
+    "isNew": true,
+    "rating": {
+      "average": 4.9,
+      "count": 634,
+      "distribution": {
+        "1": 5,
+        "2": 8,
+        "3": 12,
+        "4": 109,
+        "5": 500
+      }
+    },
+    "dates": {
+      "createdAt": "2025-08-15T09:00:00.000Z",
+      "updatedAt": "2025-10-12T08:30:00.000Z"
+    }
+  },
+  {
+    "id": "prod-6",
+    "slug": "yoga-mat-premium",
+    "name": {
+      "en": "Premium Non-Slip Yoga Mat",
+      "ar": "سجادة يوغا فاخرة غير قابلة للانزلاق"
+    },
+    "description": {
+      "en": "Practice in comfort with our eco-friendly yoga mat. Extra-thick cushioning, superior grip, and made from sustainable materials. Includes carrying strap.",
+      "ar": "مارس التمارين براحة مع سجادة اليوغا الصديقة للبيئة. وسادة سميكة إضافية وقبضة فائقة ومصنوعة من مواد مستدامة. تتضمن حزام حمل."
+    },
+    "shortDescription": {
+      "en": "Eco-friendly, extra-thick, non-slip yoga mat",
+      "ar": "سجادة يوغا صديقة للبيئة وسميكة للغاية وغير قابلة للانزلاق"
+    },
+    "images": [
+      {
+        "id": "img-prod-6-1",
+        "url": "/assets/images/products/sports/yoga-mat-purple.jpg",
+        "alt": "Purple Yoga Mat",
+        "priority": true
+      },
+      {
+        "id": "img-prod-6-2",
+        "url": "/assets/images/products/sports/yoga-mat-rolled.jpg",
+        "alt": "Rolled Yoga Mat with Strap"
+      }
+    ],
+    "price": {
+      "amount": 59.99,
+      "currency": "USD",
+      "compareAtAmount": 79.99
+    },
+    "categoryId": "cat-5",
+    "vendorId": "vendor-5",
+    "inventory": {
+      "quantity": 95,
+      "isInStock": true
+    },
+    "tags": ["yoga", "fitness", "eco-friendly", "sports"],
+    "isFeatured": false,
+    "isNew": false,
+    "rating": {
+      "average": 4.7,
+      "count": 267,
+      "distribution": {
+        "1": 3,
+        "2": 7,
+        "3": 20,
+        "4": 87,
+        "5": 150
+      }
+    },
+    "dates": {
+      "createdAt": "2024-06-12T10:30:00.000Z",
+      "updatedAt": "2025-10-10T15:00:00.000Z"
+    }
+  },
+  {
+    "id": "prod-7",
+    "slug": "bestseller-novel-collection",
+    "name": {
+      "en": "Contemporary Fiction Bestseller Collection",
+      "ar": "مجموعة روايات الخيال المعاصر الأكثر مبيعًا"
+    },
+    "description": {
+      "en": "A curated collection of 5 award-winning contemporary novels. Perfect for book clubs or gift-giving. Includes works from critically acclaimed authors.",
+      "ar": "مجموعة منسقة من 5 روايات معاصرة حائزة على جوائز. مثالية لنوادي الكتب أو الهدايا. تتضمن أعمالًا من مؤلفين معتمدين من النقاد."
+    },
+    "shortDescription": {
+      "en": "5-book collection of award-winning contemporary novels",
+      "ar": "مجموعة 5 كتب من الروايات المعاصرة الحائزة على جوائز"
+    },
+    "images": [
+      {
+        "id": "img-prod-7-1",
+        "url": "/assets/images/products/books/novel-collection.jpg",
+        "alt": "Book Collection",
+        "priority": true
+      }
+    ],
+    "price": {
+      "amount": 75.00,
+      "currency": "USD",
+      "compareAtAmount": 95.00
+    },
+    "categoryId": "cat-6",
+    "vendorId": "vendor-3",
+    "inventory": {
+      "quantity": 32,
+      "isInStock": true
+    },
+    "tags": ["books", "fiction", "collection", "bestseller"],
+    "isFeatured": false,
+    "isNew": false,
+    "rating": {
+      "average": 4.8,
+      "count": 143,
+      "distribution": {
+        "1": 2,
+        "2": 3,
+        "3": 8,
+        "4": 35,
+        "5": 95
+      }
+    },
+    "dates": {
+      "createdAt": "2024-09-05T11:00:00.000Z",
+      "updatedAt": "2025-10-07T13:45:00.000Z"
+    }
+  },
+  {
+    "id": "prod-8",
+    "slug": "leather-crossbody-bag",
+    "name": {
+      "en": "Genuine Leather Crossbody Bag",
+      "ar": "حقيبة جلدية أصلية متقاطعة"
+    },
+    "description": {
+      "en": "Timeless style meets functionality. Crafted from full-grain leather with multiple compartments, adjustable strap, and secure zipper closure.",
+      "ar": "أسلوب خالد يلتقي بالوظيفة. مصنوع من الجلد الكامل الحبوب مع عدة حجرات وحزام قابل للتعديل وإغلاق سحاب آمن."
+    },
+    "shortDescription": {
+      "en": "Full-grain leather bag with adjustable strap",
+      "ar": "حقيبة جلدية كاملة الحبوب مع حزام قابل للتعديل"
+    },
+    "images": [
+      {
+        "id": "img-prod-8-1",
+        "url": "/assets/images/products/fashion/leather-bag-brown.jpg",
+        "alt": "Brown Leather Crossbody Bag",
+        "priority": true
+      },
+      {
+        "id": "img-prod-8-2",
+        "url": "/assets/images/products/fashion/leather-bag-detail.jpg",
+        "alt": "Bag Detail View"
+      }
+    ],
+    "price": {
+      "amount": 129.99,
+      "currency": "USD"
+    },
+    "categoryId": "cat-2",
+    "vendorId": "vendor-2",
+    "inventory": {
+      "quantity": 18,
+      "isInStock": true,
+      "lowStockThreshold": 10
+    },
+    "tags": ["fashion", "leather", "bag", "accessories"],
+    "isFeatured": true,
+    "isNew": false,
+    "rating": {
+      "average": 4.6,
+      "count": 78,
+      "distribution": {
+        "1": 1,
+        "2": 2,
+        "3": 9,
+        "4": 28,
+        "5": 38
+      }
+    },
+    "dates": {
+      "createdAt": "2024-04-18T09:30:00.000Z",
+      "updatedAt": "2025-10-11T10:15:00.000Z"
+    }
+  }
+]

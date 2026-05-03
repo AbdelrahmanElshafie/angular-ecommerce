@@ -1,0 +1,22 @@
+<div *ngIf="open" class="fixed inset-0 z-50">
+  <!-- Backdrop -->
+  <div
+    [@backdropFade]
+    class="fixed inset-0 bg-black/50"
+    (click)="onBackdropClick()"
+    aria-hidden="true"
+  ></div>
+
+  <!-- Sheet -->
+  <div
+    [@slideIn]
+    [class]="'fixed inset-y-0 flex flex-col bg-white shadow-xl dark:bg-gray-950 ' + (side === 'right' ? 'right-0' : 'left-0')"
+    style="width: min(100vw, 400px);"
+    role="dialog"
+    aria-modal="true"
+    (keydown)="onKeyDown($event)"
+    tabindex="-1"
+  >
+    <ng-content></ng-content>
+  </div>
+</div>

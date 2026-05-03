@@ -1,0 +1,15 @@
+<span [class]="avatarClasses">
+  <img
+    *ngIf="src && !imageError"
+    [src]="src"
+    [alt]="alt"
+    class="aspect-square h-full w-full object-cover"
+    (error)="onImageError()"
+  />
+  <span
+    *ngIf="!src || imageError"
+    [class]="fallbackClasses"
+  >
+    {{ fallbackText }}
+  </span>
+</span>
